@@ -19,7 +19,49 @@ namespace WindowForm
 
         private void button1_Click(object sender, EventArgs e)
         {
+            textBox4.Text = textBox3.Text;
+        }
 
+        private void CopyOnEnter(object sender, EventArgs e)
+        {
+            textBox4.Text = textBox3.Text;
+        }
+
+        private void textBox3_TextChanged(object sender, EventArgs e)
+        {
+            textBox4.Text = textBox3.Text;
+
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Hold_Input(object sender, MouseEventArgs e)
+        {
+
+            if (textBox3.Enabled == true)
+            {
+                textBox3.Enabled = false;
+            }
+            else { 
+                textBox3.Enabled = true;
+            }
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            if (textBox3.Visible == true)
+            {
+                
+                textBox3.Visible = false;
+            }
+            else
+            {
+                textBox3.Visible = true;
+
+            }
         }
     }
 }
