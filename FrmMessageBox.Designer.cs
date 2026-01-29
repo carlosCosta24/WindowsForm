@@ -30,6 +30,7 @@
         {
             this.btnShowMes = new System.Windows.Forms.Button();
             this.btnMessageWTitel = new System.Windows.Forms.Button();
+            this.CheckBox = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnShowMes
@@ -52,11 +53,22 @@
             this.btnMessageWTitel.UseVisualStyleBackColor = true;
             this.btnMessageWTitel.Click += new System.EventHandler(this.btnMessageWTitel_Click);
             // 
+            // CheckBox
+            // 
+            this.CheckBox.Location = new System.Drawing.Point(45, 175);
+            this.CheckBox.Name = "CheckBox";
+            this.CheckBox.Size = new System.Drawing.Size(328, 105);
+            this.CheckBox.TabIndex = 3;
+            this.CheckBox.Text = "Check Box/ Radio / Group";
+            this.CheckBox.UseVisualStyleBackColor = true;
+            this.CheckBox.Click += new System.EventHandler(this.CheckBox_Click);
+            // 
             // FrmMessageBox
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.CheckBox);
             this.Controls.Add(this.btnMessageWTitel);
             this.Controls.Add(this.btnShowMes);
             this.Name = "FrmMessageBox";
@@ -68,5 +80,6 @@
         #endregion
         private System.Windows.Forms.Button btnShowMes;
         private System.Windows.Forms.Button btnMessageWTitel;
+        private System.Windows.Forms.Button CheckBox;
     }
 }

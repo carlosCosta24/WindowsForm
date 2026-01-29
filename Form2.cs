@@ -31,7 +31,9 @@ namespace WindowForm
 
         private void button2_Click(object sender, EventArgs e)
         {
-            if (MessageBox.Show("Are you sure", "Confirmation", MessageBoxButtons.OKCancel, MessageBoxIcon.Warning) == DialogResult.OK)
+            if (MessageBox.Show("Are you sure", "Confirmation", 
+                MessageBoxButtons.OKCancel, 
+                MessageBoxIcon.Warning) == DialogResult.OK)
             {
 
                 MessageBox.Show("You chose ok");
@@ -42,9 +44,11 @@ namespace WindowForm
         private void btn3_Click(object sender, EventArgs e)
         {
 
-            if (MessageBox.Show("Are you sure", "Confirmation", MessageBoxButtons.OKCancel, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2) == DialogResult.OK)
+            if (MessageBox.Show("Are you sure",
+                "Confirmation", MessageBoxButtons.OKCancel,
+                MessageBoxIcon.Warning,
+                MessageBoxDefaultButton.Button2) == DialogResult.OK)
             {
-
                 MessageBox.Show("You chose ok");
 
             }

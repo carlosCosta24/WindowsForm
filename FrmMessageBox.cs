@@ -30,5 +30,11 @@ namespace WindowForm
                 this.BackColor= Color.Black;
             };
         }
+
+        private void CheckBox_Click(object sender, EventArgs e)
+        {
+            Form Open = new Groups();
+            Open.ShowDialog();
+        }
     }
 }
