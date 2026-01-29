@@ -1,11 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace WindowForm
@@ -41,7 +35,8 @@ namespace WindowForm
             {
                 textBox3.Enabled = false;
             }
-            else { 
+            else
+            {
                 textBox3.Enabled = true;
             }
         }
@@ -50,8 +45,9 @@ namespace WindowForm
         {
             if (textBox3.Visible == true)
             {
-                
+
                 textBox3.Visible = false;
+
             }
             else
             {
@@ -68,8 +64,9 @@ namespace WindowForm
                 textBox3.BackColor = Color.White;
 
             }
-            else { 
-                
+            else
+            {
+
                 textBox3.BackColor = Color.Red;
             }
         }
@@ -82,6 +79,7 @@ namespace WindowForm
         private void button8_Click(object sender, EventArgs e)
         {
             this.Text = "test";
+
         }
 
         private void button9_Click(object sender, EventArgs e)
@@ -94,6 +92,22 @@ namespace WindowForm
             label1.Text = "Production";
             button9.Enabled = false;
 
+        }
+
+        private void button5_MouseDown(object sender, MouseEventArgs e)
+        {
+            button5.BackColor = Color.Blue;
+
+        }
+
+        private void OnHover(object sender, EventArgs e)
+        {
+            button5.BackColor = Color.BlueViolet;
+        }
+
+        private void brnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }
